@@ -1,0 +1,18 @@
+{
+    "name": "react-ui-library",
+    "version": "2.1.0",
+    "description": "A modern React UI component library",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "webpack --config webpack.config.js",
+        "test": "jest"
+    },
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.45",
+        "typescript": "^5.3.3"
+    }
+}
